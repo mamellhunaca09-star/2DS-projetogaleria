@@ -1,28 +1,58 @@
-<h1>Teste Bootstrap</h1>
-<div class="alert alert-primary" role="alert">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Destinos</a>
+  </div>
+</nav>
+
+<main class="container mt-5">
+  <section class="text-center mb-5 p-4 bg-light rounded">
+    <h1 class="display-4">Descubra Novos Horizontes</h1>
+    <p class="lead">Os destinos selecionados para você.</p>
+  </section>
 
   <div class="row">
-    <div class="col">
-      <div class="card">
-        <div class="card-body">
-          <img src="img/logo_horacio.png">
-        </div> <!--fim card body-->
-      </div> <!--fim card-->
-    </div> <!--fim col-->
-
-  <div class="col">
-    <div class="card">
-      <div class="card-body">
-        <img src="img/crud.png">
-        
+    
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="img/trancoso.jpg" class="card-img-top" alt="Trancoso">
+        <div class="card-body text-center">
+          <h5 class="card-title">Trancoso, BA</h5>
+          <p class="card-text">Trancoso é uma charmosa vila localizada no sul da Bahia, a cerca de 780 km de Salvador,
+             a capital do estado. Pertencente ao município de Porto Seguro, 
+             Trancoso é um destino que combina história, cultura e beleza natural de maneira única,
+              sendo um dos lugares mais procurados tanto por brasileiros quanto por turistas 
+              internacionais.</p>
+          <button class="btn btn-primary">Ver mais</button>
+        </div>
       </div>
     </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="img/fossas de iguaçu.jpg" class="card-img-top" alt="Destino 2">
+        <div class="card-body text-center">
+          <h5 class="card-title">Cataratas de iguaçu</h5>
+          <p class="card-text">Foz do Iguaçu, no Paraná, abriga as Cataratas do Iguaçu, 
+            uma das Sete Maravilhas Naturais do Mundo, composta por mais de 270 quedas d'água.
+             Localizada na Tríplice Fronteira com Argentina e Paraguai, a cidade é um hub turístico
+             que mistura natureza, a gigante hidrelétrica de Itaipu e diversidade cultural.</p>
+          <button class="btn btn-primary">Ver mais</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 mb-4">
+      <div class="card h-100 shadow-sm">
+        <img src="img/praia vila velha.jpg" class="card-img-top" alt="Destino 3">
+        <div class="card-body text-center">
+          <h5 class="card-title">Praia da costa</h5>
+          <p class="card-text">A Praia da Costa é a principal referência em Vila Velha, ES, 
+            conhecida por sua orla badalada, infraestrutura completa e águas limpas em grande parte 
+            do ano, sendo eleita uma das mais bonitas da Grande Vitória.</p>
+          <button class="btn btn-primary">Ver mais</button>
+        </div>
+      </div>
+    </div>
+
   </div>
-</div>
-<h1>NICK<span class="badge text-bg-secondary">^^</span></h1>
-<h2>NICK <span class="badge text-bg-secondary">^^</span></h2>
-<h3>NICK <span class="badge text-bg-secondary">^^</span></h3>
-<h4>NICK <span class="badge text-bg-secondary">^^</span></h4>
-<h5>NICK <span class="badge text-bg-secondary">^^</span></h5>
-<h6>NICK <span class="badge text-bg-secondary">^^</span></h6>
-<router-outlet />
+</main>
